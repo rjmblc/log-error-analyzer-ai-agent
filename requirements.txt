@@ -1,0 +1,15 @@
+crewai
+litellm
+google-generativeai
+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+
+httpx
+streamlit
+
+pytest
+pytest-asyncio
