@@ -1,15 +1,9 @@
-crewai
-litellm
-google-generativeai
-
+crewai[groq]
 fastapi
 uvicorn[standard]
 pydantic
 pydantic-settings
 python-dotenv
-
 httpx
 streamlit
-
 pytest
-pytest-asyncio
