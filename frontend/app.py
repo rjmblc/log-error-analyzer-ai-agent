@@ -21,11 +21,12 @@ settings = Settings()
 # ---------------------------------------------------------
 
 st.set_page_config(
-    page_title="Error Log Analyzer AI Agent - Incident Management",
+    page_title="IncidentIQ AI — Agentic Incident Analysis & Resolution Assistant",
     page_icon="🔍"
 )
 
-st.title("Error Log Analyzer AI Agent - Incident Management")
+st.title("🔍 LogSage AI")
+st.subheader("Agentic AI for Intelligent Error Analysis & Root Cause Diagnosis")
 
 
 # ---------------------------------------------------------
